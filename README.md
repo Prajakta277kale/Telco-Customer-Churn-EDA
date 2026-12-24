@@ -57,14 +57,18 @@ This project demonstrates how Python-based exploratory data analysis can help id
 
 ## Data Visualizations
 
-### 1. Churn by Contract Type
-![Churn by Contract](churn_by_contract.png)
+1. [Churn by Contract](churn_by_contract.png)
+   
+   ![Churn by Contract](churn_by_contract.png)
 
-### 2. Churn by Tenure
-![Churn by Tenure](churn_by_tenure.png)
+2. [Churn by Payment Method](churn_by_payment.png)
+   
+   ![Churn by Payment](churn_by_payment.png)
 
-### 3. Churn by Payment Method
-![Churn by Payment Method](churn_by_payment.png)
+3. [Churn by Tenure](churn_by_tenure.png)
+   
+   ![Churn by Tenure](churn_by_tenure.png)
 
-### 4. Monthly Charges by Churn
-![Monthly Charges](monthly_charges.png)
+4. [Monthly Charges](monthly_charges.png)
+   
+   ![Monthly Charges](monthly_charges.png)
